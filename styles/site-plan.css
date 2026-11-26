@@ -51,7 +51,7 @@ a:focus-visible {
 }
 
 .brand span {
-  color: #e4c47f;
+  color: #d6a64f;
   font-size: 0.8rem;
   font-weight: 500;
 }
@@ -69,7 +69,7 @@ a:focus-visible {
 }
 
 .site-header nav a:hover {
-  color: #e4c47f;
+  color: #d6a64f;
   text-decoration: underline;
 }
 
@@ -102,7 +102,7 @@ a:focus-visible {
 
 .hero > p:last-child {
   max-width: 680px;
-  color: #465a53;
+  color: #596b65;
   font-size: 1.1rem;
 }
 
@@ -135,7 +135,7 @@ a:focus-visible {
 
 .section-label {
   margin: 0 0 0.45rem;
-  color: #7a5a20;
+  color: #183c36;
 }
 
 .plan-section ul,
@@ -211,7 +211,7 @@ a:focus-visible {
   width: 1rem;
   height: 1rem;
   flex: 0 0 auto;
-  border: 1px solid #aeb9b3;
+  border: 1px solid #d9e1dc;
   border-radius: 50%;
 }
 
@@ -229,6 +229,18 @@ a:focus-visible {
 
 .swatch.text {
   background: #172a26;
+}
+
+.swatch.surface {
+  background: #fff;
+}
+
+.swatch.muted {
+  background: #596b65;
+}
+
+.swatch.border {
+  background: #d9e1dc;
 }
 
 code {

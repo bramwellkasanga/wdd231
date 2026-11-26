@@ -23,10 +23,11 @@
     <header class="site-header">
       <a class="brand" href="#top">Germiston Chamber <span>Project Site Plan</span></a>
       <nav aria-label="Site plan sections">
+        <a href="#site-name">Site name</a>
         <a href="#purpose">Purpose</a>
-        <a href="#audience">Audience</a>
-        <a href="#structure">Structure</a>
+        <a href="#scenarios">Scenarios</a>
         <a href="#design">Design</a>
+        <a href="#wireframes">Wireframe</a>
       </nav>
     </header>
 
@@ -41,15 +42,26 @@
       </section>
 
       <div class="plan-grid">
-        <section class="plan-section" id="purpose" aria-labelledby="purpose-title">
-          <p class="section-label">01 · Project foundation</p>
-          <h2 id="purpose-title">Site name and purpose</h2>
+        <section class="plan-section" id="site-name" aria-labelledby="site-name-title">
+          <p class="section-label">01 · Project identity</p>
+          <h2 id="site-name-title">Site name</h2>
           <h3>Germiston Chamber of Commerce</h3>
           <p>
-            This is a proposed chamber website concept for the WDD 231 course project.
-            It will help local businesses become more visible, find practical business
-            resources, and connect with opportunities in Germiston and the surrounding
-            Ekurhuleni area.
+            The name identifies both the organization and the community it serves.
+            “Germiston” makes the local focus clear, while “Chamber of Commerce”
+            communicates its role in connecting and supporting businesses.
+          </p>
+          <p><strong>Optional domain:</strong> germistonchamber.io</p>
+        </section>
+
+        <section class="plan-section" id="purpose" aria-labelledby="purpose-title">
+          <p class="section-label">02 · Project purpose</p>
+          <h2 id="purpose-title">Site purpose</h2>
+          <p>
+            The website helps businesses and residents discover Germiston-area
+            businesses, find chamber and community events, learn about membership,
+            and explore local information for the Germiston and wider Ekurhuleni
+            community.
           </p>
           <h3>Site goals</h3>
           <ul>
@@ -96,8 +108,8 @@
           </div>
         </section>
 
-        <section class="plan-section" aria-labelledby="scenarios-title">
-          <p class="section-label">03 · User scenarios</p>
+        <section class="plan-section" id="scenarios" aria-labelledby="scenarios-title">
+          <p class="section-label">03 · Visitor questions</p>
           <h2 id="scenarios-title">Questions the site should answer</h2>
           <ol>
             <li>How can I join, what does membership offer, and who can I contact?</li>
@@ -130,26 +142,33 @@
           </p>
         </section>
 
-        <section class="plan-section" aria-labelledby="wireframes-title">
+        <section class="plan-section" id="wireframes" aria-labelledby="wireframes-title">
           <p class="section-label">05 · Page layout</p>
-          <h2 id="wireframes-title">Home page wireframe notes</h2>
+          <h2 id="wireframes-title">Home page wireframes</h2>
+          <p>
+            Add your own black-and-white, hand-drawn sketches for the small and
+            large home-page viewports here. Photograph or scan each sketch and
+            include it in this document. The layout notes below describe the
+            current page, but are not a substitute for the required sketches.
+          </p>
           <div class="wireframe-grid">
             <article class="wireframe-card">
-              <h3>Desktop</h3>
+              <h3>Large viewport layout notes</h3>
               <ol>
                 <li>Header with chamber identity and horizontal navigation.</li>
-                <li>Wide hero image with a clear Join call to action.</li>
-                <li>Three-column area for events, weather, and announcements.</li>
-                <li>Member spotlights followed by a full-width footer.</li>
+                <li>Wide hero with a clear membership call to action.</li>
+                <li>Main content column for events and member spotlights.</li>
+                <li>Side column for local weather and a directory call to action.</li>
+                <li>Full-width footer with contact and course details.</li>
               </ol>
             </article>
             <article class="wireframe-card">
-              <h3>Mobile</h3>
+              <h3>Small viewport layout notes</h3>
               <ol>
-                <li>Compact header with a menu button and chamber identity.</li>
-                <li>Full-width hero and prominent Join call to action.</li>
-                <li>Events, weather, announcements, and member cards stacked vertically.</li>
-                <li>Readable single-column footer links and contact details.</li>
+                <li>Compact header with chamber identity and a menu button.</li>
+                <li>Full-width hero and prominent membership call to action.</li>
+                <li>Events, spotlights, weather, and directory prompt stacked vertically.</li>
+                <li>Single-column footer with contact and course details.</li>
               </ol>
             </article>
           </div>
@@ -169,33 +188,45 @@
 
         <section class="plan-section design-section" id="design" aria-labelledby="design-title">
           <p class="section-label">07 · Visual direction</p>
-          <h2 id="design-title">Design brief</h2>
+          <h2 id="design-title">Color scheme and typography</h2>
           <dl class="design-list">
             <div>
-              <dt>Primary</dt>
-              <dd><span class="swatch primary" aria-hidden="true"></span><code>#183C36</code> — deep evergreen</dd>
+              <dt>Primary — deep evergreen</dt>
+              <dd><span class="swatch primary" aria-hidden="true"></span><code>#183C36</code> — header, footer, links, and headings</dd>
             </div>
             <div>
-              <dt>Secondary</dt>
-              <dd><span class="swatch secondary" aria-hidden="true"></span><code>#D6A64F</code> — warm gold</dd>
+              <dt>Accent — warm gold</dt>
+              <dd><span class="swatch secondary" aria-hidden="true"></span><code>#D6A64F</code> — focus outlines, dividers, and small highlights</dd>
             </div>
             <div>
-              <dt>Background</dt>
-              <dd><span class="swatch background" aria-hidden="true"></span><code>#F3F5F1</code> — soft neutral</dd>
+              <dt>Page background — soft neutral</dt>
+              <dd><span class="swatch background" aria-hidden="true"></span><code>#F3F5F1</code> — page and card backgrounds</dd>
             </div>
             <div>
-              <dt>Text</dt>
-              <dd><span class="swatch text" aria-hidden="true"></span><code>#172A26</code> — dark green-black</dd>
+              <dt>Surface — white</dt>
+              <dd><span class="swatch surface" aria-hidden="true"></span><code>#FFFFFF</code> — content cards and text on the header/footer</dd>
+            </div>
+            <div>
+              <dt>Body text — dark green-black</dt>
+              <dd><span class="swatch text" aria-hidden="true"></span><code>#172A26</code> — primary paragraph and list text</dd>
+            </div>
+            <div>
+              <dt>Secondary text — muted green-gray</dt>
+              <dd><span class="swatch muted" aria-hidden="true"></span><code>#596B65</code> — supporting labels and secondary information</dd>
+            </div>
+            <div>
+              <dt>Borders — pale green-gray</dt>
+              <dd><span class="swatch border" aria-hidden="true"></span><code>#D9E1DC</code> — card and section boundaries</dd>
             </div>
             <div>
               <dt>Typography</dt>
-              <dd>DM Sans, with a sans-serif fallback for clear, approachable reading.</dd>
+              <dd>DM Sans is used for headings, body text, navigation, and labels, with a sans-serif fallback.</dd>
             </div>
           </dl>
           <p>
             Evergreen establishes a steady civic identity, with gold reserved for
-            highlights and calls to action. Light backgrounds and dark text keep
-            content readable across screen sizes.
+            highlights. Light surfaces and dark text support readable content
+            across screen sizes.
           </p>
         </section>
       </div>

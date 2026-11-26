@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Discover the Germiston community and the businesses served by the local chamber."
+      content="Explore eight places and local heritage highlights in Germiston, Gauteng."
     >
     <meta name="author" content="Bramwell Kasanga">
     <meta name="theme-color" content="#183c36">
     <meta property="og:title" content="Discover Germiston | Germiston Chamber">
     <meta
       property="og:description"
-      content="Learn about the Germiston community and explore local chamber member businesses."
+      content="Explore places, local history, and community highlights in Germiston."
     >
     <meta
       property="og:image"
@@ -35,6 +35,7 @@
     >
     <script src="scripts/navigation.js" defer></script>
     <script src="scripts/date.js" defer></script>
+    <script type="module" src="scripts/discover.mjs"></script>
     <title>Discover Germiston | Germiston Chamber</title>
   </head>
   <body>
@@ -73,37 +74,33 @@
         <p class="eyebrow">People · Place · Opportunity</p>
         <h1 id="page-title">Discover Germiston</h1>
         <p>
-          Germiston is part of Gauteng's Ekurhuleni area. The chamber's directory
-          highlights businesses serving the local community and surrounding
-          area.
+          Explore local landmarks, green spaces, and stories from Germiston and
+          the surrounding Ekurhuleni area.
+        </p>
+        <p class="visit-message" id="visit-message" aria-live="polite">
+          Checking your last visit…
         </p>
       </section>
 
-      <section class="content-section" aria-labelledby="community-title">
-        <h2 id="community-title">Explore the local business community</h2>
+      <section class="discover-section" aria-labelledby="discover-title">
+        <h2 id="discover-title">Places and stories worth discovering</h2>
         <p>
-          Whether you live nearby, run a business, or are learning about the area,
-          the chamber directory is a starting point for finding local services and
-          connecting with member businesses.
+          From Victoria Lake to Germiston's aviation and railway heritage, these
+          highlights offer a starting point for exploring the area. Confirm
+          access and opening times with each venue before you visit.
         </p>
-        <div class="content-grid">
-          <article class="content-card">
-            <h3>Browse member businesses</h3>
-            <p>
-              View business descriptions, addresses, phone numbers, websites, and
-              membership levels.
-            </p>
-            <a href="directory.html">Open the directory</a>
-          </article>
-          <article class="content-card">
-            <h3>Build local connections</h3>
-            <p>
-              Chamber membership is intended to help businesses become more visible
-              and connect with opportunities in the community.
-            </p>
-            <a href="join.html">Explore membership</a>
-          </article>
-        </div>
+        <p class="discover-status" id="discover-status" aria-live="polite"></p>
+        <div class="discover-grid" id="discover-grid"></div>
+        <p class="map-attribution">
+          Location search links use OpenStreetMap. Map data ©
+          <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
+          Photos are individually credited.
+        </p>
+        <noscript>
+          <p class="error-message">
+            Enable JavaScript to view the Germiston places and visitor message.
+          </p>
+        </noscript>
       </section>
     </main>
 

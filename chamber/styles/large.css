@@ -113,3 +113,27 @@
     gap: 2rem;
   }
 }
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .discover-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-areas:
+      "lake lake airport airport"
+      "lake lake museum museum"
+      "stadium stadium park park"
+      "heritage heritage railway church";
+    gap: 1.1rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .discover-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-areas:
+      "lake lake airport airport museum museum"
+      "lake lake airport airport church church"
+      "stadium stadium park park railway railway"
+      "stadium stadium heritage heritage railway railway";
+    gap: 1.25rem;
+  }
+}
