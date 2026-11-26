@@ -157,6 +157,26 @@ a:focus-visible {
   background: #f3f5f1;
 }
 
+.wireframe-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 0.75rem;
+  border: 1px solid #d9e1dc;
+  background: #fff;
+}
+
+.font-example {
+  margin: 0.75rem 0 0;
+}
+
+.heading-example {
+  margin-top: 1rem;
+  color: #183c36;
+  font-family: "Merriweather", serif;
+  font-size: 1.35rem;
+}
+
 .persona-card h3,
 .wireframe-card h3 {
   margin-top: 0;

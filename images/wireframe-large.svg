@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+  <title id="title">Large viewport home page wireframe</title>
+  <desc id="desc">Horizontal navigation, two-column hero, place cards, saved places banner, and footer.</desc>
+  <rect width="760" height="520" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="2">
+    <rect x="20" y="10" width="720" height="65"/>
+    <rect x="40" y="28" width="150" height="28"/>
+    <rect x="450" y="31" width="70" height="20"/>
+    <rect x="530" y="31" width="90" height="20"/>
+    <rect x="630" y="31" width="90" height="20"/>
+    <rect x="20" y="90" width="720" height="190"/>
+    <rect x="40" y="115" width="310" height="24"/>
+    <rect x="40" y="155" width="300" height="55"/>
+    <rect x="40" y="225" width="120" height="34"/>
+    <rect x="390" y="110" width="330" height="150"/>
+    <rect x="20" y="295" width="720" height="28"/>
+    <rect x="20" y="338" width="220" height="105"/>
+    <rect x="270" y="338" width="220" height="105"/>
+    <rect x="520" y="338" width="220" height="105"/>
+    <rect x="20" y="458" width="720" height="52"/>
+  </g>
+  <g fill="#111" font-family="sans-serif" font-size="12" text-anchor="middle">
+    <text x="555" y="190">HERO IMAGE</text>
+    <text x="380" y="314">FEATURED PLACES</text>
+    <text x="130" y="395">PLACE CARD</text>
+    <text x="380" y="395">PLACE CARD</text>
+    <text x="630" y="395">PLACE CARD</text>
+    <text x="380" y="488">SAVED PLACES BANNER</text>
+  </g>
+</svg>
